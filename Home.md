@@ -133,12 +133,12 @@ Automatic Diagnosis
 > Date: 2014
 
 - Sequential Matching Network: A New Architecture for Multi-turn Response Selection in Retrieval-Based Chatbots
-> They propose a sequential matching network (SMN) to keep relationships among utterances and important contextual information in concatenates utterances
+> They propose a sequential matching network (SMN) to keep relationships among utterances and important contextual information in concatenates utterances </br>
 > Date: 2018
 
 - DocChat: An Information Retrieval Approach for Chatbot Engines
 Using Unstructured Documents
-> A novel information retrieval approach for chatbot engines that can leverage unstructured documents, instead of Q-R pairs, to respond to utterances.
+> A novel information retrieval approach for chatbot engines that can leverage unstructured documents, instead of Q-R pairs, to respond to utterances. </br>
 > Date: 2016
 
 #### Hybird Method
