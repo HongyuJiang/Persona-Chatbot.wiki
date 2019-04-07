@@ -8,7 +8,7 @@
 
 ## Content
 
-- [Personality](##Personality)
+- [Personality](##personality)
 - [Application](##Application)
 - [Dialogue Systems](##Dialogue-Systems)
 - [Corpus](##Corpus)
