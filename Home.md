@@ -8,18 +8,18 @@
 
 ## Content
 
-- [Personality](##personality)
-- [Application](##Application)
-- [Dialogue Systems](##Dialogue-Systems)
-- [Corpus](##Corpus)
-- [Word Embedding](##Word-Embedding)
-- [Topic/Personality in Text](##Topic/Personality-in-Text)
-- [Personality Detection](##Personality-Detection)
-- [Chatbot](##Chatbot)
-- [Evaluation / NLP](##Evaluation)
-- [Current weakness](##Current-weakness)
-- [Proposals](##Proposals)
-- [Others](##Others)
+- [Personality](#Personality)
+- [Application](#Application)
+- [Dialogue Systems](#Dialogue-Systems)
+- [Corpus](#Corpus)
+- [Word Embedding](#Word-Embedding)
+- [Topic/Personality in Text](#Topic/Personality-in-Text)
+- [Personality Detection](#Personality-Detection)
+- [Chatbot](#Chatbot)
+- [Evaluation / NLP](#Evaluation)
+- [Current weakness](#Current-weakness)
+- [Proposals](#Proposals)
+- [Others](#Others)
 
 ## Personality	
 - 一组精神特质（类型）
