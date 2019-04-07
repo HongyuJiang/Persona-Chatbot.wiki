@@ -465,6 +465,6 @@ Using Unstructured Documents
 
 ## Examples
 
-- [Chat topic extraction using LDA]（https://github.com/HongyuJiang/Persona-Chatbot/blob/master/colab-notes/chat_features_visualization.ipynb）
+- Chat topic extraction using LDA [Gate]（https://github.com/HongyuJiang/Persona-Chatbot/blob/master/colab-notes/chat_features_visualization.ipynb）
 
-- [Seq2Seq training with QQ chat history]（https://github.com/HongyuJiang/Persona-Chatbot/blob/master/colab-notes/use_chat_history_to_predict_user's_answer.ipynb）
+- Seq2Seq training with QQ chat history [Gate]（https://github.com/HongyuJiang/Persona-Chatbot/blob/master/colab-notes/use_chat_history_to_predict_user's_answer.ipynb）
