@@ -20,6 +20,7 @@
 - [Current weakness](#Current-weakness)
 - [Proposals](#Proposals)
 - [Others](#Others)
+- [Examples](#Examples)
 
 ## Personality	
 - 一组精神特质（类型）
@@ -462,7 +463,7 @@ Using Unstructured Documents
 > 如果Encoder是RNN的话，后输入的单词会稀释之前单词的权重，因此所有的单词并非等权的，Google提出Sequence to Sequence模型时发现把输入句子逆序输入做翻译效果会更好。
 
 
-## Example
+## Examples
 
 - [Chat topic extraction using LDA]{https://github.com/HongyuJiang/Persona-Chatbot/blob/master/colab-notes/chat_features_visualization.ipynb}
 
