@@ -460,3 +460,10 @@ Using Unstructured Documents
 ## Others
 
 > 如果Encoder是RNN的话，后输入的单词会稀释之前单词的权重，因此所有的单词并非等权的，Google提出Sequence to Sequence模型时发现把输入句子逆序输入做翻译效果会更好。
+
+
+## Example
+
+- [Chat topic extraction using LDA]{https://github.com/HongyuJiang/Persona-Chatbot/blob/master/colab-notes/chat_features_visualization.ipynb}
+
+- [Seq2Seq training with QQ chat history]{https://github.com/HongyuJiang/Persona-Chatbot/blob/master/colab-notes/use_chat_history_to_predict_user's_answer.ipynb}
